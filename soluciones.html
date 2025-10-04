@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Asteroid Impact Visualizer — Soluciones</title>
+  <style>
+    /* ===== RESET ===== */
+    * { box-sizing: border-box; margin:0; padding:0; }
+    html, body { height:100%; font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; background: linear-gradient(180deg,#020416 0%,#061233 60%,#00121a 100%); color:#dfefff; -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale; padding-bottom:60px; }
+
+    /* ===== TOPBAR ===== */
+    .topbar { position:fixed; top:0; left:0; right:0; height:74px; display:flex; align-items:center; justify-content:space-between; padding:12px 20px; background:linear-gradient(180deg, rgba(5,12,30,0.85), rgba(3,6,12,0.75)); border-bottom:1px solid rgba(255,255,255,0.04); z-index:200; backdrop-filter: blur(6px); }
+    .brand { display:flex; align-items:center; gap:12px; }
+    .brand-text h1 { font-size:1.05rem; color:#bfe8ff; letter-spacing:0.6px; }
+    nav.nav { display:flex; gap:12px; align-items:center; }
+    nav.nav a { text-decoration:none; color:#dfefff; padding:8px 12px; border-radius:8px; font-weight:600; font-size:0.93rem; transition: all .18s ease; }
+    nav.nav a:hover { background: rgba(11,80,150,0.15); transform: translateY(-2px); color:#bfe8ff; }
+
+    /* ===== HERO ===== */
+    main { max-width:1200px; margin:110px auto 40px; padding:0 20px; }
+    .hero { text-align:center; margin-bottom:40px; }
+    .hero h2 { font-size:1.7rem; margin-bottom:12px; color:#9fe6ff; }
+    .hero p { color:#cfeeff; margin-bottom:20px; line-height:1.5; }
+
+    /* ===== CARDS ===== */
+    .cards { display:grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap:18px; }
+    .card { background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); border-radius:12px; padding:18px; border:1px solid rgba(90,160,240,0.06); box-shadow: 0 8px 30px rgba(0,60,120,0.06); transition: transform .18s, box-shadow .18s; }
+    .card:hover { transform: translateY(-8px); box-shadow:0 20px 45px rgba(0,80,160,0.12); }
+    .card h3 { color:#9fe6ff; margin-bottom:8px; }
+    .card p { color:#cfeeff; line-height:1.4; }
+
+    /* ===== FOOTER ===== */
+    .footer { position:fixed; left:0; right:0; bottom:0; padding:12px 20px; background:linear-gradient(180deg,#00111f,#000814); border-top:1px solid rgba(255,255,255,0.03); text-align:center; color:#9ebed6; font-size:13px; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-text">
+        <h1>Asteroid Impact Visualizer</h1>
+      </div>
+    </div>
+    <nav class="nav">
+      <a href="index.html">Inicio</a>
+      <a href="soluciones.html">Soluciones</a>
+      <a href="datos.html">Datos</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h2>🛡️ Estrategias para Evitar Impactos</h2>
+      <p>Explora métodos que los científicos han propuesto para desviar asteroides peligrosos y proteger la Tierra.</p>
+    </section>
+
+    <section class="cards">
+      <article class="card">
+        <h3>💥 Impactores Cinéticos</h3>
+        <p>Disparar una nave contra el asteroide para cambiar ligeramente su trayectoria y evitar la colisión con la Tierra.</p>
+      </article>
+
+      <article class="card">
+        <h3>🔧 Tractores Gravitacionales</h3>
+        <p>Acercar una nave al asteroide para que su gravedad altere su camino lentamente con el tiempo.</p>
+      </article>
+
+      <article class="card">
+        <h3>☄️ Desviación con Explosivos</h3>
+        <p>Detonar cargas cerca o sobre el asteroide para cambiar su rumbo mediante la fuerza de la explosión.</p>
+      </article>
+
+      <article class="card">
+        <h3>🛸 Alteración Solar</h3>
+        <p>Usar espejos gigantes para calentar la superficie y crear pequeñas emisiones de gas que empujen al asteroide lentamente.</p>
+      </article>
+
+      <article class="card">
+        <h3>🛰️ Monitoreo Constante</h3>
+        <p>Vigilar los asteroides cercanos con telescopios y satélites para detectar amenazas con años de anticipación.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    🚀 Datos: NASA &amp; USGS • Educativo
+  </footer>
+</body>
+</html>
